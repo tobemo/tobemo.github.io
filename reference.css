@@ -1,0 +1,28 @@
+.container {  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Header Header"
+    "Profile Pyramid"
+    "Index IndexImage"
+    "Demo ImageImage"
+    "Tooling .";
+}
+
+.Header { grid-area: Header; }
+
+.Profile { grid-area: Profile; }
+
+.Pyramid { grid-area: Pyramid; }
+
+.Index { grid-area: Index; }
+
+.IndexImage { grid-area: IndexImage; }
+
+.Demo { grid-area: Demo; }
+
+.ImageImage { grid-area: ImageImage; }
+
+.Tooling { grid-area: Tooling; }
