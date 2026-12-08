@@ -55,9 +55,9 @@
         <p class="kicker">Computer vision</p>
         <h2>ViT EuroSAT JEPA</h2>
         <h4 class="kicker">Classifying satellite images</h4>
-        <p><span class="label">Problem.</span> EuroSAT contains 27,000 Sentinel-2 RGB images across 10 land-cover classes. The question was whether I-JEPA pre-training improves a ViT classifier over direct classifier fitting, and whether FiLM helps with seasonal variation.</p>
-        <p><span class="label">Approach.</span> Starting from ImageNet weights, I compared immediate classifier fitting with I-JEPA pre-training followed by a classifier head, at native 64×64 and upscaled 224×224. FiLM was dropped after weak results.</p>
-        <p><span class="label">Result.</span> Test accuracy rose from 95.111% to 95.901% unscaled and from 98.099% to 98.469% rescaled. Rescaling mattered more than JEPA.</p>
+        <p><span class="label">Problem.</span> Classify terrain types from satellite images.</p>
+        <p><span class="label">Approach.</span> Apply the deep learning architecture ViT to the satellite images. Plus leveraging I-JEPA pre-training to get further accuracy gains.</p>
+        <p><span class="label">Result.</span> Competitive results achieved in minutes. Further improvements made when first pre-training with JEPA.</p>
         <p class="repo-links">
           <a class="button-link" href="https://github.com/tobemo/VitEuroSAT">Repository</a>
           <a class="text-link" href="https://github.com/tobemo/VitEuroSAT/blob/showcase/THOUGHTS.md">Design notes</a>
@@ -74,9 +74,9 @@
         <p class="kicker">Time series</p>
         <h2>MNIST online classification</h2>
         <h4 class="kicker">Forecasting which number will be written</h4>
-        <p><span class="label">Problem.</span> Classify handwritten digits from sequential pen-stroke data in real time, rather than from flattened MNIST images.</p>
-        <p><span class="label">Approach.</span> Apply ROCKET's random convolutional kernels to the stroke sequence and train only the final linear layer, replacing the non-differentiable PPV pooling with a compatible implementation. Predictions update as strokes arrive.</p>
-        <p><span class="label">Result.</span> The demo classifies digits live as they are drawn; the recorded GIF runs at roughly 2× speed.</p>
+        <p><span class="label">Problem.</span> Classify handwritten digits from sequential pen-stroke data in real time, rather than from finished images.</p>
+        <p><span class="label">Approach.</span> Apply the deep learning architecture 'ROCKET' to the stroke sequence as it arrives.</p>
+        <p><span class="label">Result.</span> High accuracy with confidence increasing as more of the number is being drawn. Agnostic to where on the canvas the drawing occurs.</p>
         <p class="repo-links">
           <a class="button-link" href="https://github.com/tobemo/RealTimeMnist">Repository</a>
           <a class="text-link" href="https://github.com/tobemo/RealTimeMnist/blob/main/notes/architecture.md">Architecture notes</a>
@@ -93,9 +93,9 @@
         <p class="kicker">Classical machine learning</p>
         <h2>STUMPY on bearings</h2>
         <h4 class="kicker">Scanning for anomalies in vibrations</h4>
-        <p><span class="label">Problem.</span> Detect early bearing degradation in NASA IMS 2nd_test vibration data for predictive maintenance.</p>
-        <p><span class="label">Approach.</span> On the 984-window subset, compare intra-window summaries (mean, std, min, max) via STUMPY with multivariate mstump, and raw windows against a healthy reference via cross matrix profile, in a no-look-ahead replay.</p>
-        <p><span class="label">Result.</span> On bearing_0, the univariate std AB-join produced the earliest 5σ intra warning at 2004-02-16 03:42, about a day before the visible vibration jump; multivariate mstump followed about 0.6 day before the jump.</p>
+        <p><span class="label">Problem.</span> Detect early bearing degradation in 'NASA IMS Bearings'-vibration dataset in the context of predictive maintenance.</p>
+        <p><span class="label">Approach.</span> Leverage stumpy to efficiently calculate self-similarities to scan for what is normal and abnormal.</p>
+        <p><span class="label">Result.</span> Detects anomalies about halfway to failure, giving plenty of time to react.</p>
         <p class="repo-links">
           <a class="button-link" href="https://github.com/tobemo/StumpyBearingHealth">Repository</a>
           <a class="text-link" href="https://github.com/tobemo/StumpyBearingHealth/blob/main/THOUGHTS.md">Design notes</a>
