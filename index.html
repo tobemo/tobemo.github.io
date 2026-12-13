@@ -34,6 +34,7 @@
         <h2>Index</h2>
         <ol class="index-list">
           <li><a href="#demo-vit-eurosat-jepa">Classifying satellite images</a></li>
+          <li><a href="#demo-shash-bearings">Forecasting time to failure</a></li>
           <li><a href="#demo-mnist-online">Forecasting handwriting</a></li>
           <li><a href="#demo-stumpy-bearings">Scanning for anomalies</a></li>
           <li><a href="#tooling">Tooling</a></li>
@@ -70,6 +71,26 @@
       <figure class="media-col demo-media">
         <img src="assets/img/vit-samples-latents.png" alt="EuroSAT RGB samples and latent representations" width="854" height="584" loading="lazy" decoding="async">
       <figcaption>EuroSAT RGB samples and latent representations.</figcaption>
+      </figure>
+    </section>
+
+    <!-- TODO -->
+    <section class="row two-col demo" id="demo-shash-bearing">
+      <div class="text-col">
+        <p class="kicker">Time series</p>
+        <h2>Bearing Failure Forecasting</h2>
+        <h4 class="kicker">Forecasting proximity to failure from vibrations</h4>
+        <p><span class="label">Problem.</span> Estimate how close a bearing of the NASA IMS Bearings vibration dataset is to failure, in the context of predictive maintenance.</p>
+        <p><span class="label">Approach.</span> A deep forest model is trained to output a full probability distribution around a 0-1 failure score. This enables more fine-grained interpretations like "a 75% chance of failure within 10 days".</p>
+        <p><span class="label">Result.</span> The predicted distribution narrows and shifts toward failure as the bearing degrades, giving confident warnings near end of life.</p>
+        <p class="repo-links">
+          <a class="button-link" href="https://github.com/tobemo/DeepLearningBearingHealth">Repository</a>
+          <a class="text-link" href="https://github.com/tobemo/DeepLearningBearingHealth/blob/main/THOUGHTS.md">Design notes</a>
+        </p>
+      </div>
+      <figure class="media-col demo-media">
+        <img src="assets/img/shash_ridges.gif" alt="Predicted failure distributions narrowing and shifting toward failure over a bearing's life" width="700" height="500" loading="lazy" decoding="async">
+        <figcaption>Predicted failure-score distributions over the life of a bearing.</figcaption>
       </figure>
     </section>
 
